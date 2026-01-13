@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tienda de Camisetas de Fútbol</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #0b3d91;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #062c66;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+    .price {
+      color: #0b3d91;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .card button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      border: none;
+      background-color: #0b3d91;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .card button:hover {
+      background-color: #062c66;
+    }
+    footer {
+      background-color: #0b3d91;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tienda de Camisetas de Fútbol</h1>
+    <p>Las mejores camisetas de tus equipos favoritos</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Equipos</a>
+    <a href="#">Ofertas</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <section class="container">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x250?text=FC+Barcelona" alt="Camiseta Barcelona">
+      <h3>FC Barcelona 2024</h3>
+      <p class="price">$79.99</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x250?text=Real+Madrid" alt="Camiseta Real Madrid">
+      <h3>Real Madrid 2024</h3>
+      <p class="price">$79.99</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x250?text=Argentina" alt="Camiseta Argentina">
+      <h3>Selección Argentina</h3>
+      <p class="price">$84.99</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x250?text=Brasil" alt="Camiseta Brasil">
+      <h3>Selección Brasil</h3>
+      <p class="price">$84.99</p>
+      <button>Comprar</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Tienda de Camisetas de Fútbol. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
